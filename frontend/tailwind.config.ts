@@ -1,0 +1,98 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+      },
+      colors: {
+        brand: {
+          50:  "#eff6ff",
+          100: "#dbeafe",
+          200: "#bfdbfe",
+          300: "#93c5fd",
+          400: "#60a5fa",
+          500: "#3b82f6",
+          600: "#2563eb",
+          700: "#1d4ed8",
+          800: "#1e40af",
+          900: "#1e3a8a",
+          950: "#172554",
+        },
+        accent: {
+          50:  "#ecfdf5",
+          100: "#d1fae5",
+          200: "#a7f3d0",
+          300: "#6ee7b7",
+          400: "#34d399",
+          500: "#10b981",
+          600: "#059669",
+          700: "#047857",
+        },
+        surface: {
+          50:  "#f8faff",
+          100: "#f0f4ff",
+          200: "#e8f0fe",
+          300: "#bfdbfe",
+          400: "#93c5fd",
+          500: "#3b82f6",
+          600: "#2563eb",
+          700: "#1a4db5",
+          800: "#1e40af",
+          900: "#1e3a8a",
+        },
+      },
+      borderRadius: {
+        DEFAULT: "8px",
+        sm:  "6px",
+        md:  "8px",
+        lg:  "10px",
+        xl:  "12px",
+        "2xl": "14px",
+        "3xl": "18px",
+      },
+      boxShadow: {
+        xs:       "0 1px 2px 0 rgb(37 99 235 / 0.04)",
+        soft:     "0 1px 3px 0 rgb(37 99 235 / 0.06), 0 1px 2px -1px rgb(37 99 235 / 0.04)",
+        card:     "0 2px 6px -1px rgb(37 99 235 / 0.07), 0 1px 3px -1px rgb(37 99 235 / 0.05)",
+        elevated: "0 8px 20px -4px rgb(37 99 235 / 0.10), 0 4px 8px -4px rgb(37 99 235 / 0.07)",
+        "glow-teal":    "0 0 0 3px rgb(59 130 246 / 0.15), 0 2px 8px rgb(59 130 246 / 0.18)",
+        "glow-teal-lg": "0 0 0 4px rgb(59 130 246 / 0.12), 0 4px 16px rgb(59 130 246 / 0.22)",
+        "glow-green":   "0 0 0 3px rgb(16 185 129 / 0.15)",
+        "inner-teal":   "inset 0 1px 0 rgb(59 130 246 / 0.12)",
+        dropdown: "0 4px 16px -2px rgb(37 99 235 / 0.10), 0 2px 8px -2px rgb(37 99 235 / 0.06)",
+      },
+      animation: {
+        "pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "spin-slow":  "spin 3s linear infinite",
+        "wave":       "wave 1.2s ease-in-out infinite",
+        "glow":       "glow 2s ease-in-out infinite",
+        "float":      "float 6s ease-in-out infinite",
+        "slide-in":   "slideIn 0.25s ease-out",
+        "fade-up":    "fadeUp 0.35s ease-out both",
+        "shimmer":    "shimmer 1.6s linear infinite",
+        "pop-in":     "popIn 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275)",
+      },
+      keyframes: {
+        wave:   { "0%, 100%": { transform: "scaleY(1)" },   "50%": { transform: "scaleY(2)" } },
+        glow:   { "0%, 100%": { boxShadow: "0 0 20px rgb(59 130 246 / 0.2)" }, "50%": { boxShadow: "0 0 36px rgb(59 130 246 / 0.45)" } },
+        float:  { "0%, 100%": { transform: "translateY(0px)" }, "50%": { transform: "translateY(-8px)" } },
+        slideIn:{ from: { opacity: "0", transform: "translateX(-6px)" }, to: { opacity: "1", transform: "translateX(0)" } },
+        fadeUp: { from: { opacity: "0", transform: "translateY(10px)" }, to: { opacity: "1", transform: "translateY(0)" } },
+        shimmer:{ "0%": { backgroundPosition: "-200% 0" }, "100%": { backgroundPosition: "200% 0" } },
+        popIn:  { from: { opacity: "0", transform: "scale(0.92)" }, to: { opacity: "1", transform: "scale(1)" } },
+      },
+      backdropBlur: { xs: "2px" },
+      spacing: { "62": "15.5rem", "72": "18rem" },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
